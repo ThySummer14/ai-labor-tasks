@@ -49,25 +49,29 @@ def category(gwas):
             (False, True): "physical_only", (False, False): "other"}[info, physical]
 
 
-def rebuild(output):
+def iter_task_activities():
+    """Yield each source task with its distinct detailed and general activity codes."""
     for item in read_csv(SOURCE / "manifest.csv"):
         path = SOURCE / item["filename"]
         if hashlib.sha256(path.read_bytes()).hexdigest() != item["sha256"]:
             raise ValueError(f"Source checksum mismatch: {path}")
-    tasks = read_csv(SOURCE / "task_statements.csv")
-    occupations = {r["O*NET-SOC Code"]: r["Title"] for r in read_csv(SOURCE / "occupation_data.csv")}
-    elements = {r["Element ID"]: r["Element Name"] for r in read_csv(SOURCE / "content_model_reference.csv")}
     hierarchy = {r["DWA Element ID"]: r["GWA Element ID"] for r in read_csv(SOURCE / "gwas_to_iwas_to_dwas.csv")}
     links = defaultdict(set)
     for r in read_csv(SOURCE / "tasks_to_dwas.csv"):
         links[r["O*NET-SOC Code"], r["Task ID"]].add(r["DWA Element ID"])
+    for task in read_csv(SOURCE / "task_statements.csv"):
+        dwas = links[task["O*NET-SOC Code"], task["Task ID"]]
+        yield task, dwas, {hierarchy[dwa] for dwa in dwas}
+
+
+def rebuild(output):
+    occupations = {r["O*NET-SOC Code"]: r["Title"] for r in read_csv(SOURCE / "occupation_data.csv")}
+    elements = {r["Element ID"]: r["Element Name"] for r in read_csv(SOURCE / "content_model_reference.csv")}
     groups = defaultdict(list)
-    for task in tasks:
+    for task, dwas, gwas in iter_task_activities():
         code, key = task["O*NET-SOC Code"], task["Task ID"]
         if code not in OCCUPATIONS:
             continue
-        dwas = links[code, key]
-        gwas = {hierarchy[dwa] for dwa in dwas}
         groups[code].append(dict(soc=code, occupation_zh=OCCUPATIONS[code], occupation_en=occupations[code],
                                  task_id=key, task=task["Task"], task_type=task["Task Type"],
                                  dwa_ids="|".join(sorted(dwas)), gwa_ids="|".join(sorted(gwas)),

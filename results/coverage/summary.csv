@@ -1,0 +1,5 @@
+scope,occupations,occupations_with_both,occupations_with_same_task,occupations_across_tasks_only,tasks,mapped_tasks,multiple_gwa_tasks,information_tasks,physical_tasks,same_task
+all_tasks,923,565,54,511,18838,18838,3189,2651,5106,57
+all_in_core_occupations,910,557,54,503,18592,18592,3155,2598,5051,57
+core_tasks,910,471,39,432,14071,14071,2436,2064,3537,41
+include_computers,923,576,61,515,18838,18838,3189,2914,5106,67

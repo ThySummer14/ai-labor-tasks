@@ -2,11 +2,13 @@
 
 本项目结合马克思主义政治经济学中的劳动过程研究与计算社会科学。我们研究一项职业内部的劳动分工：一条具体任务中，文本模型能协助形成什么产物，哪些观察、执行、核验和决策仍由劳动者完成？美国 O*NET® 职业任务描述是数据来源，劳动者实际采用模型后的行为和结果需要额外证据。
 
-[一页研究简报](outputs/pilot-01/预实验简报.pdf) · [五职业预实验报告](research/预实验报告.md)
+[全库分析与首轮模型对照](research/全库劳动任务分析.md) · [一页预实验简报](outputs/pilot-01/预实验简报.pdf) · [五职业预实验报告](research/预实验报告.md)
 
 ## 已完成的工作
 
 仓库保留了 O*NET® 31.0 的五份官方源表、逐文件校验值和分析脚本。从五种职业共 139 条任务中，每个职业抽取 20 条，组成 100 条样本。已完成官方活动映射分析、分类口径敏感性检查，以及 20 条由 Codex 生成的探索性判断。目前独立人工标注为 0 条。
+
+将相同口径扩展到全库的 18,838 条任务后，在有任务描述的 923 种职业中，565 种（61.2%）的活动编码同时覆盖信息处理与实物操作。另把首轮模型判断与活动编码按任务配对：模型判为可起草或可辅助的 9 条中，有 6 条缺少本研究定义的信息活动编码。这 6 条给下一轮人工复核提供了具体问题。[研究报告](research/全库劳动任务分析.md)
 
 ## 从首批 20 条开始
 
@@ -20,9 +22,11 @@
 
 ```sh
 python3 scripts/pilot.py
+python3 scripts/coverage.py
+python3 scripts/compare_coding.py
 ```
 
-此命令重建 `results/` 下的派生 CSV，保留模型判断和人工工作簿。使用 `--output 目录` 可在新位置比较结果。绘图需要 Matplotlib 和可用的中文字体，读取 Excel 需要 openpyxl。本次环境为 Python 3.12.9、Matplotlib 3.11.2 和 openpyxl 3.1.5。
+这三个命令依次重建五职业试验的派生 CSV、全库分职业统计和首组交叉表。使用各脚本的 `--help` 查看输出位置选项。绘图需要 Matplotlib 和可用的中文字体，读取 Excel 需要 openpyxl。本次环境为 Python 3.12.9、Matplotlib 3.11.2 和 openpyxl 3.1.5。
 
 ```sh
 python3 scripts/figure.py
@@ -41,6 +45,8 @@ python3 scripts/evaluate.py outputs/pilot-01/人工独立标注.xlsx
 | [分职业统计](results/occupation_counts.csv) / [口径敏感性](results/sensitivity.csv) | 各组任务数和扩大信息活动口径的变化 |
 | [评测样本](results/sample.csv) | 100 条任务、稳定编号及组次，无模型答案 |
 | [首批模型原始判断](results/codex_wave1.json) | 20 条探索标注，附连续原文与判断理由；独立填写后再打开 |
+| [全库汇总](results/coverage/summary.csv) / [逐职业统计](results/coverage/occupation_detail.csv) | 四种口径下的职业并存、单条任务并存与映射覆盖 |
+| [首组交叉表](results/coverage/pilot_coding_comparison.csv) | 官方信息活动编码与模型四类判断的配对计数 |
 
 ## 许可与署名
 
