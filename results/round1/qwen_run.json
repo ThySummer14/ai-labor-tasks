@@ -1,0 +1,23 @@
+{
+  "model": "mlx-community/Qwen2.5-1.5B-Instruct-4bit",
+  "revision": "8b403126fc14f14cfc99bb4cfa72ecbc129ea677",
+  "weights_sha256": "0979f33d1bc58afcf696d13f57977644e7b11a6f0eec3e631d8e9463d18c0717",
+  "sample_sha256": "a24ca31255c523152f35731733b8f42d831a5deb748f986cbac084d1841b9f3c",
+  "script_sha256": "447444cbafa4f39113952c28e7522e426301c7547e0d9ecdbda83b828fc4b29a",
+  "packages": {
+    "mlx": "0.31.1",
+    "mlx-lm": "0.29.1",
+    "transformers": "4.57.6"
+  },
+  "token_ids": {
+    "D": 35,
+    "A": 32,
+    "N": 45,
+    "U": 52
+  },
+  "choice_orders": [
+    "DANU",
+    "UNAD"
+  ],
+  "method": "greedy maximum over four next-token logits; one task per fresh prompt"
+}

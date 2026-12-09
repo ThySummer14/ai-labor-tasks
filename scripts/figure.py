@@ -11,7 +11,7 @@ from matplotlib.ticker import MultipleLocator
 from pilot import ROOT, read_csv
 
 
-def draw(folder, output):
+def set_chinese_font():
     for name in ("PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", "Arial Unicode MS", "SimHei"):
         try:
             font_manager.findfont(name, fallback_to_default=False)
@@ -21,6 +21,10 @@ def draw(folder, output):
         break
     else:
         raise SystemExit("请安装任一中文字体，例如 Noto Sans CJK SC，然后重新运行。")
+
+
+def draw(folder, output):
+    set_chinese_font()
     rows = read_csv(folder / "occupation_counts.csv")
     colors = ("#247B76", "#BA5835", "#574C88", "#DCE1E3", "#8C9499")
     fields = ("info_only", "physical_only", "both", "other", "unmapped")

@@ -2,19 +2,19 @@
 
 本项目结合马克思主义政治经济学中的劳动过程研究与计算社会科学。我们研究一项职业内部的劳动分工：一条具体任务中，文本模型能协助形成什么产物，哪些观察、执行、核验和决策仍由劳动者完成？美国 O*NET® 职业任务描述是数据来源，劳动者实际采用模型后的行为和结果需要额外证据。
 
-[全库分析与首轮模型对照](research/全库劳动任务分析.md) · [一页预实验简报](outputs/pilot-01/预实验简报.pdf) · [五职业预实验报告](research/预实验报告.md)
+[本轮一页简报（PDF）](outputs/round-01/百条任务研究简报.pdf) · [百条任务研究报告](research/百条任务研究报告.md) · [逐条结果](results/round1/task_results.csv) · [全库分析](research/全库劳动任务分析.md)
 
 ## 已完成的工作
 
-仓库保留了 O*NET® 31.0 的五份官方源表、逐文件校验值和分析脚本。从五种职业共 139 条任务中，每个职业抽取 20 条，组成 100 条样本。已完成官方活动映射分析、分类口径敏感性检查，以及 20 条由 Codex 生成的探索性判断。目前独立人工标注为 0 条。
+仓库保留了 O*NET® 31.0 的五份官方源表、逐文件校验值和分析脚本。从五种职业共 139 条任务中，每个职业抽取 20 条。Codex 已完成 100 条任务编码并逐条复读 43 条肯定判断。其中 32 条能对应原文明确的产物或动作，11 条依赖额外假设。本地 Qwen 对同一批任务做选项顺序对照，交换展示顺序后 72 条改变类别。目前独立人工标注为 0 条。[实验方案](research/百条实验方案.md) · [分组统计](results/round1/summary.csv)
 
 将相同口径扩展到全库的 18,838 条任务后，在有任务描述的 923 种职业中，565 种（61.2%）的活动编码同时覆盖信息处理与实物操作。另把首轮模型判断与活动编码按任务配对：模型判为可起草或可辅助的 9 条中，有 6 条缺少本研究定义的信息活动编码。这 6 条给下一轮人工复核提供了具体问题。[研究报告](research/全库劳动任务分析.md)
 
-## 从首批 20 条开始
+## 独立人工复核
 
 1. 读[编码手册](research/编码手册.md)，打开[人工独立标注表](outputs/pilot-01/人工独立标注.xlsx)，另存一份供自己填写。
 2. 对 T001 至 T020，每行填写 E 至 G 列：一个类别、一段逐字复制的英文依据、一句中文理由。保留真实的犹豫，证据不足可选 U。先保留这份独立判断，再看模型逐条结果。
-3. 用下面的评测命令读取填好的表。程序按稳定编号配对，报告纳入条数、准确率、Macro-F1、Cohen’s κ、各类支持数与混淆矩阵。首批用来发现分歧，尚余 80 条可作口径冻结后的评测。
+3. 用下面的评测命令读取填好的表。程序按稳定编号配对，报告纳入条数、准确率、Macro-F1、Cohen’s κ、各类支持数与混淆矩阵。100 条均已有公开的模型判断，独立复核者应先保存自己的编码。
 
 ## 复现
 
@@ -24,13 +24,15 @@
 python3 scripts/pilot.py
 python3 scripts/coverage.py
 python3 scripts/compare_coding.py
+python3 scripts/round1.py
 ```
 
-这三个命令依次重建五职业试验的派生 CSV、全库分职业统计和首组交叉表。使用各脚本的 `--help` 查看输出位置选项。绘图需要 Matplotlib 和可用的中文字体，读取 Excel 需要 openpyxl。本次环境为 Python 3.12.9、Matplotlib 3.11.2 和 openpyxl 3.1.5。
+以上命令依次重建五职业试验的派生 CSV、全库分职业统计、首组交叉表和百条实验统计。使用各脚本的 `--help` 查看输出位置选项。绘图需要 Matplotlib 和可用的中文字体，读取 Excel 需要 openpyxl。本次环境为 Python 3.12.9、Matplotlib 3.11.2 和 openpyxl 3.1.5。
 
 ```sh
 python3 scripts/figure.py
-python3 scripts/evaluate.py outputs/pilot-01/人工独立标注.xlsx
+python3 scripts/round1_figure.py
+python3 scripts/evaluate.py outputs/pilot-01/人工独立标注.xlsx --predictions results/round1/codex_all100.json
 ```
 
 将上面最后一个文件名替换为本人已填写的副本。空模板应显示 `paired: 0`、`metrics: null`。也可使用 UTF-8 CSV，列名为 `sample_id,label,evidence,reason`。将其他模型的同结构 JSON 数组交给 `--predictions` 即可复用评测。
