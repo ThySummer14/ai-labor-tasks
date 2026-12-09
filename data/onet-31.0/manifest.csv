@@ -1,0 +1,6 @@
+filename,rows,sha256,official_url
+content_model_reference.csv,3006,370033744006dbd5df048431d42a402f6741a00a229b6d0f4e4f4249b6399c04,https://www.onetcenter.org/dl_files/database/db_31_0_csv/content_model_reference.csv
+gwas_to_iwas_to_dwas.csv,2087,ae4e9f166187bfe8e6328a21470689ed188e7ed831090ace2a21c66cebb31a49,https://www.onetcenter.org/dl_files/database/db_31_0_csv/gwas_to_iwas_to_dwas.csv
+occupation_data.csv,1016,a09eae1d6609686e44e05b7290993a1c8b523d8ca224bc0eedc194c855c3ee02,https://www.onetcenter.org/dl_files/database/db_31_0_csv/occupation_data.csv
+task_statements.csv,18838,4568e14d8db6f05551ad37e056e909b13ebae4a26bcb5ff915bb5f281d582c57,https://www.onetcenter.org/dl_files/database/db_31_0_csv/task_statements.csv
+tasks_to_dwas.csv,24087,15624d31acb85627736a87dc7c485edffe30361262571c8242fad4ae9e7678a6,https://www.onetcenter.org/dl_files/database/db_31_0_csv/tasks_to_dwas.csv

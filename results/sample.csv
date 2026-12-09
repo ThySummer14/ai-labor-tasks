@@ -1,0 +1,101 @@
+sample_id,wave,soc,occupation_zh,occupation_en,task_id,task
+T001,1,13-2011.00,会计师与审计师,Accountants and Auditors,21513,Examine records and interview workers to ensure recording of transactions and compliance with laws and regulations.
+T002,1,13-2011.00,会计师与审计师,Accountants and Auditors,21529,"Direct activities of personnel engaged in filing, recording, compiling, and transmitting financial records."
+T003,1,47-2111.00,电工,Electricians,2888,"Place conduit, pipes, or tubing, inside designated partitions, walls, or other concealed areas, and pull insulated wires or cables through the conduit to complete circuits between boxes."
+T004,1,13-2011.00,会计师与审计师,Accountants and Auditors,21518,Examine inventory to verify journal and ledger entries.
+T005,1,43-6014.00,秘书与行政助理（一般类）,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",2814,Supervise other clerical staff and provide training and orientation to new staff.
+T006,1,43-6014.00,秘书与行政助理（一般类）,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",20284,"Compose, type, and distribute meeting notes, routine correspondence, or reports, such as presentations or expense, statistical, or monthly reports."
+T007,1,47-2111.00,电工,Electricians,2893,"Provide assistance during emergencies by operating floodlights or generators, placing flares, or driving needed vehicles."
+T008,1,47-2111.00,电工,Electricians,2882,Prepare sketches or follow blueprints to determine the location of wiring or equipment and to ensure conformance to building and safety codes.
+T009,1,13-2011.00,会计师与审计师,Accountants and Auditors,21516,Review accounts for discrepancies and reconcile differences.
+T010,1,49-3023.00,汽车维修技师,Automotive Service Technicians and Mechanics,23523,Inspect vehicles for damage and record findings so that necessary repairs can be made.
+T011,1,47-2111.00,电工,Electricians,2880,"Plan layout and installation of electrical wiring, equipment, or fixtures, based on job specifications and local codes."
+T012,1,43-6014.00,秘书与行政助理（一般类）,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",20282,"Set up and manage paper or electronic filing systems, recording information, updating paperwork, or maintaining documents, such as attendance records, correspondence, or other material."
+T013,1,29-1141.00,注册护士,Registered Nurses,1848,Observe nurses and visit patients to ensure proper nursing care.
+T014,1,49-3023.00,汽车维修技师,Automotive Service Technicians and Mechanics,23551,"Retrofit vehicle fuel systems with aftermarket products, such as vapor transfer devices, evaporation control devices, swirlers, lean burn devices, and friction reduction devices, to enhance combustion and fuel efficiency."
+T015,1,29-1141.00,注册护士,Registered Nurses,1846,Direct or supervise less-skilled nursing or healthcare personnel or supervise a particular unit.
+T016,1,29-1141.00,注册护士,Registered Nurses,1855,"Provide health care, first aid, immunizations, or assistance in convalescence or rehabilitation in locations such as schools, hospitals, or industry."
+T017,1,43-6014.00,秘书与行政助理（一般类）,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",20280,"Use computers for various applications, such as database management or word processing."
+T018,1,29-1141.00,注册护士,Registered Nurses,1864,Consult with institutions or associations regarding issues or concerns relevant to the practice and profession of nursing.
+T019,1,49-3023.00,汽车维修技师,Automotive Service Technicians and Mechanics,23524,Test and adjust repaired systems to meet manufacturers' performance specifications.
+T020,1,49-3023.00,汽车维修技师,Automotive Service Technicians and Mechanics,23536,Maintain cleanliness of work area.
+T021,2,49-3023.00,汽车维修技师,Automotive Service Technicians and Mechanics,23525,"Repair, reline, replace, and adjust brakes."
+T022,2,47-2111.00,电工,Electricians,2891,"Perform physically demanding tasks, such as digging trenches to lay conduit or moving or lifting heavy objects."
+T023,2,29-1141.00,注册护士,Registered Nurses,1862,Provide or arrange for training or instruction of auxiliary personnel or students.
+T024,2,43-6014.00,秘书与行政助理（一般类）,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",2793,Locate and attach appropriate files to incoming correspondence requiring replies.
+T025,2,43-6014.00,秘书与行政助理（一般类）,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",20286,"Collect and deposit money into accounts, disburse funds from cash accounts to pay bills or invoices, keep records of collections and disbursements, and ensure accounts are balanced."
+T026,2,47-2111.00,电工,Electricians,2874,"Diagnose malfunctioning systems, apparatus, or components, using test equipment and hand tools to locate the cause of a breakdown and correct the problem."
+T027,2,47-2111.00,电工,Electricians,2873,"Assemble, install, test, or maintain electrical or electronic wiring, equipment, appliances, apparatus, or fixtures, using hand tools or power tools."
+T028,2,13-2011.00,会计师与审计师,Accountants and Auditors,21511,"Examine and evaluate financial and information systems, recommending controls to ensure system reliability and data integrity."
+T029,2,49-3023.00,汽车维修技师,Automotive Service Technicians and Mechanics,23546,"Install, adjust, or repair hydraulic or electromagnetic automatic lift mechanisms used to raise and lower automobile windows, seats, and tops."
+T030,2,43-6014.00,秘书与行政助理（一般类）,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",20288,Develop or maintain internal or external company Web sites.
+T031,2,49-3023.00,汽车维修技师,Automotive Service Technicians and Mechanics,23543,"Overhaul or replace carburetors, blowers, generators, distributors, starters, and pumps."
+T032,2,13-2011.00,会计师与审计师,Accountants and Auditors,21512,"Inspect cash on hand, notes receivable and payable, negotiable securities, and canceled checks to confirm records are accurate."
+T033,2,13-2011.00,会计师与审计师,Accountants and Auditors,21530,Conduct pre-implementation audits to determine if systems and programs under development will work as planned.
+T034,2,47-2111.00,电工,Electricians,2892,Provide preliminary sketches or cost estimates for materials or services.
+T035,2,13-2011.00,会计师与审计师,Accountants and Auditors,21506,"Report to management about asset utilization and audit results, and recommend changes in operations and financial activities."
+T036,2,29-1141.00,注册护士,Registered Nurses,1844,"Order, interpret, and evaluate diagnostic tests to identify and assess patient's condition."
+T037,2,29-1141.00,注册护士,Registered Nurses,1856,"Perform physical examinations, make tentative diagnoses, and treat patients en route to hospitals or at disaster site triage centers."
+T038,2,49-3023.00,汽车维修技师,Automotive Service Technicians and Mechanics,23526,Estimate costs of vehicle repair.
+T039,2,43-6014.00,秘书与行政助理（一般类）,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",2804,Order and dispense supplies.
+T040,2,29-1141.00,注册护士,Registered Nurses,1840,"Monitor, record, and report symptoms or changes in patients' conditions."
+T041,3,13-2011.00,会计师与审计师,Accountants and Auditors,21521,"Develop, implement, modify, and document recordkeeping and accounting systems, making use of current computer technology."
+T042,3,43-6014.00,秘书与行政助理（一般类）,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",2803,"Mail newsletters, promotional material, or other information."
+T043,3,29-1141.00,注册护士,Registered Nurses,1847,Prepare patients for and assist with examinations or treatments.
+T044,3,47-2111.00,电工,Electricians,2884,"Install ground leads and connect power cables to equipment, such as motors."
+T045,3,13-2011.00,会计师与审计师,Accountants and Auditors,21523,"Examine whether the organization's objectives are reflected in its management activities, and whether employees understand the objectives."
+T046,3,43-6014.00,秘书与行政助理（一般类）,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",2808,Prepare and mail checks.
+T047,3,47-2111.00,电工,Electricians,2875,"Connect wires to circuit breakers, transformers, or other components."
+T048,3,43-6014.00,秘书与行政助理（一般类）,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",2794,"Open, read, route, and distribute incoming mail or other materials and answer routine letters."
+T049,3,47-2111.00,电工,Electricians,2886,"Repair or replace wiring, equipment, or fixtures, using hand tools or power tools."
+T050,3,13-2011.00,会计师与审计师,Accountants and Auditors,21520,Report to management regarding the finances of establishment.
+T051,3,49-3023.00,汽车维修技师,Automotive Service Technicians and Mechanics,23549,"Diagnose and replace or repair engine management systems or related sensors for flexible fuel vehicles (FFVs) with ignition timing, fuel rate, alcohol concentration, or air-to-fuel ratio malfunctions."
+T052,3,29-1141.00,注册护士,Registered Nurses,1854,"Administer local, inhalation, intravenous, or other anesthetics."
+T053,3,29-1141.00,注册护士,Registered Nurses,1843,"Consult and coordinate with healthcare team members to assess, plan, implement, or evaluate patient care plans."
+T054,3,49-3023.00,汽车维修技师,Automotive Service Technicians and Mechanics,23532,"Tear down, repair, and rebuild faulty assemblies, such as power systems, steering systems, and linkages."
+T055,3,49-3023.00,汽车维修技师,Automotive Service Technicians and Mechanics,23528,"Troubleshoot fuel, ignition, and emissions control systems, using electronic testing equipment."
+T056,3,13-2011.00,会计师与审计师,Accountants and Auditors,21509,"Supervise auditing of establishments, and determine scope of investigation required."
+T057,3,47-2111.00,电工,Electricians,2876,"Inspect electrical systems, equipment, or components to identify hazards, defects, or the need for adjustment or repair, and to ensure compliance with codes."
+T058,3,43-6014.00,秘书与行政助理（一般类）,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",2802,Manage projects or contribute to committee or team work.
+T059,3,49-3023.00,汽车维修技师,Automotive Service Technicians and Mechanics,23550,Repair or rebuild transmissions.
+T060,3,29-1141.00,注册护士,Registered Nurses,1839,"Maintain accurate, detailed reports and records."
+T061,4,43-6014.00,秘书与行政助理（一般类）,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",20287,"Coordinate conferences, meetings, or special events, such as luncheons or graduation ceremonies."
+T062,4,49-3023.00,汽车维修技师,Automotive Service Technicians and Mechanics,23540,"Repair and service air conditioning, heating, engine cooling, and electrical systems."
+T063,4,13-2011.00,会计师与审计师,Accountants and Auditors,21528,Represent clients before taxing authorities and provide support during litigation involving financial issues.
+T064,4,13-2011.00,会计师与审计师,Accountants and Auditors,21534,"Review data about material assets, net worth, liabilities, capital stock, surplus, income, or expenditures."
+T065,4,29-1141.00,注册护士,Registered Nurses,1861,"Perform administrative or managerial functions, such as taking responsibility for a unit's staff, budget, planning, or long-range goals."
+T066,4,43-6014.00,秘书与行政助理（一般类）,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",20290,"Prepare conference or event materials, such as flyers or invitations."
+T067,4,47-2111.00,电工,Electricians,2881,"Direct or train workers to install, maintain, or repair electrical wiring, equipment, or fixtures."
+T068,4,47-2111.00,电工,Electricians,2887,"Work from ladders, scaffolds, or roofs to install, maintain, or repair electrical wiring, equipment, or fixtures."
+T069,4,29-1141.00,注册护士,Registered Nurses,1845,"Monitor all aspects of patient care, including diet and physical activity."
+T070,4,29-1141.00,注册护士,Registered Nurses,1863,Refer students or patients to specialized health resources or community agencies furnishing assistance.
+T071,4,49-3023.00,汽车维修技师,Automotive Service Technicians and Mechanics,23535,"Plan work procedures, using charts, technical manuals, and experience."
+T072,4,13-2011.00,会计师与审计师,Accountants and Auditors,21532,"Prepare, analyze, or verify annual reports, financial statements, and other records, using accepted accounting and statistical procedures to assess financial condition and facilitate financial planning."
+T073,4,13-2011.00,会计师与审计师,Accountants and Auditors,21507,"Collect and analyze data to detect deficient controls, duplicated effort, extravagance, fraud, or non-compliance with laws, regulations, and management policies."
+T074,4,29-1141.00,注册护士,Registered Nurses,1860,"Direct or coordinate infection control programs, advising or consulting with specified personnel about necessary precautions."
+T075,4,49-3023.00,汽车维修技师,Automotive Service Technicians and Mechanics,23547,"Rebuild parts, such as crankshafts and cylinder blocks."
+T076,4,43-6014.00,秘书与行政助理（一般类）,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",2800,Maintain scheduling and event calendars.
+T077,4,47-2111.00,电工,Electricians,2883,"Use a variety of tools or equipment, such as power construction equipment, measuring devices, power tools, and testing equipment, such as oscilloscopes, ammeters, or test lamps."
+T078,4,49-3023.00,汽车维修技师,Automotive Service Technicians and Mechanics,23541,"Disassemble units and inspect parts for wear, using micrometers, calipers, and gauges."
+T079,4,47-2111.00,电工,Electricians,2890,Fasten small metal or plastic boxes to walls to house electrical switches or outlets.
+T080,4,43-6014.00,秘书与行政助理（一般类）,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",2796,Make copies of correspondence or other printed material.
+T081,5,43-6014.00,秘书与行政助理（一般类）,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",2806,"Provide services to customers, such as order placement or account information."
+T082,5,49-3023.00,汽车维修技师,Automotive Service Technicians and Mechanics,23529,Confer with customers to obtain descriptions of vehicle problems and to discuss work to be performed and future repair requirements.
+T083,5,49-3023.00,汽车维修技师,Automotive Service Technicians and Mechanics,23522,"Test drive vehicles and test components and systems, using equipment such as infrared engine analyzers, compression gauges, and computerized diagnostic devices."
+T084,5,29-1141.00,注册护士,Registered Nurses,1849,"Assess the needs of individuals, families, or communities, including assessment of individuals' home or work environments, to identify potential health or safety problems."
+T085,5,43-6014.00,秘书与行政助理（一般类）,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",20283,"Operate office equipment, such as fax machines, copiers, or phone systems and arrange for repairs when equipment malfunctions."
+T086,5,13-2011.00,会计师与审计师,Accountants and Auditors,21508,"Inspect account books and accounting systems for efficiency, effectiveness, and use of accepted accounting procedures to record transactions."
+T087,5,47-2111.00,电工,Electricians,20439,"Construct or fabricate parts, using hand tools, according to specifications."
+T088,5,47-2111.00,电工,Electricians,2878,"Test electrical systems or continuity of circuits in electrical wiring, equipment, or fixtures, using testing devices, such as ohmmeters, voltmeters, or oscilloscopes, to ensure compatibility and safety of system."
+T089,5,29-1141.00,注册护士,Registered Nurses,1859,"Prescribe or recommend drugs, medical devices, or other forms of treatment, such as physical therapy, inhalation therapy, or related therapeutic procedures."
+T090,5,29-1141.00,注册护士,Registered Nurses,20413,Administer medications to patients and monitor patients for reactions or side effects.
+T091,5,13-2011.00,会计师与审计师,Accountants and Auditors,21505,Prepare detailed reports on audit findings.
+T092,5,43-6014.00,秘书与行政助理（一般类）,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",2812,"Arrange conference, meeting, or travel reservations for office personnel."
+T093,5,29-1141.00,注册护士,Registered Nurses,1850,"Instruct individuals, families, or other groups on topics such as health education, disease prevention, or childbirth and develop health improvement programs."
+T094,5,47-2111.00,电工,Electricians,2879,Maintain current electrician's license or identification card to meet governmental regulations.
+T095,5,43-6014.00,秘书与行政助理（一般类）,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",2801,"Schedule and confirm appointments for clients, customers, or supervisors."
+T096,5,49-3023.00,汽车维修技师,Automotive Service Technicians and Mechanics,23545,"Rewire ignition systems, lights, and instrument panels."
+T097,5,49-3023.00,汽车维修技师,Automotive Service Technicians and Mechanics,23544,"Repair or replace parts such as pistons, rods, gears, valves, and bearings."
+T098,5,47-2111.00,电工,Electricians,2885,"Perform business management duties, such as maintaining records or files, preparing reports, or ordering supplies or equipment."
+T099,5,13-2011.00,会计师与审计师,Accountants and Auditors,21524,"Audit payroll and personnel records to determine unemployment insurance premiums, workers' compensation coverage, liabilities, and compliance with tax laws."
+T100,5,13-2011.00,会计师与审计师,Accountants and Auditors,21531,"Develop, maintain, or analyze budgets, preparing periodic reports that compare budgeted costs to actual costs."

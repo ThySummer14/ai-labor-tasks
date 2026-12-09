@@ -1,0 +1,4 @@
+data/onet-31.0/*.csv -text
+*.xlsx binary
+*.png binary
+*.pdf binary

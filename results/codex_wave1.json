@@ -1,0 +1,22 @@
+[
+  {"sample_id":"T001","label":"A","evidence":"Examine records and interview workers","reason":"模型可从记录中列出待核查事项，审计人员还要访谈员工并作出合规判断。"},
+  {"sample_id":"T002","label":"N","evidence":"Direct activities of personnel","reason":"任务的主体负责指挥人员，归档和编制记录是下属的动作。"},
+  {"sample_id":"T003","label":"N","evidence":"pull insulated wires or cables through the conduit","reason":"穿线和敷设管道都要求人在现场操作实物。"},
+  {"sample_id":"T004","label":"U","evidence":"Examine inventory to verify journal and ledger entries","reason":"若检查对象是库存清单可协助比对，若对象是库存实物则还须盘点；原文没有交代输入形式。"},
+  {"sample_id":"T005","label":"A","evidence":"provide training and orientation to new staff","reason":"模型可起草新员工入职培训内容，员工监督与实际培训仍由负责人完成。"},
+  {"sample_id":"T006","label":"A","evidence":"Compose, type, and distribute meeting notes","reason":"模型能起草纪要，分发给实际收件人仍需有人操作。"},
+  {"sample_id":"T007","label":"N","evidence":"operating floodlights or generators","reason":"这些应急动作要求操作或布置现场设备。"},
+  {"sample_id":"T008","label":"A","evidence":"ensure conformance to building and safety codes","reason":"给定规范条文后可整理核对事项，具体布线位置及图纸符合性仍须由电工核定。"},
+  {"sample_id":"T009","label":"D","evidence":"Review accounts for discrepancies and reconcile differences","reason":"将主要产物理解为对账底稿时，模型可从给定账目列出差额并草拟调节表，由会计复核。"},
+  {"sample_id":"T010","label":"A","evidence":"Inspect vehicles for damage and record findings","reason":"技师须亲自检查车辆，模型可把技师给出的观察内容整理成检查记录。"},
+  {"sample_id":"T011","label":"A","evidence":"based on job specifications and local codes","reason":"模型可将书面规格与规范整理为布局约束，电工仍须确定空间布局和安装方案。"},
+  {"sample_id":"T012","label":"A","evidence":"recording information, updating paperwork, or maintaining documents","reason":"模型可起草文档更新内容，建立和管理纸质或电子档案系统仍须人工执行。"},
+  {"sample_id":"T013","label":"N","evidence":"Observe nurses and visit patients","reason":"观察护理工作和探视患者都依赖人在场。"},
+  {"sample_id":"T014","label":"N","evidence":"Retrofit vehicle fuel systems","reason":"把改装件实际装入燃油系统要求技师操作车辆。"},
+  {"sample_id":"T015","label":"N","evidence":"Direct or supervise less-skilled nursing or healthcare personnel","reason":"描述要求对人员或部门履行监督职责，没有明确的文书产物。"},
+  {"sample_id":"T016","label":"N","evidence":"first aid, immunizations, or assistance in convalescence or rehabilitation","reason":"原文要求直接实施急救、接种或康复照护。"},
+  {"sample_id":"T017","label":"U","evidence":"database management or word processing","reason":"数据库管理和文字处理包含不同动作，原文没有指定需要交付的具体结果。"},
+  {"sample_id":"T018","label":"A","evidence":"Consult with institutions or associations regarding issues or concerns","reason":"模型可把给定的护理议题整理成咨询提纲，与机构磋商和确认意见仍需护士参与。"},
+  {"sample_id":"T019","label":"N","evidence":"Test and adjust repaired systems","reason":"检验并调节修复后的实物系统需要现场操作，原文未要求提交分析文档。"},
+  {"sample_id":"T020","label":"N","evidence":"Maintain cleanliness of work area","reason":"保持作业区域整洁需要实际清洁现场。"}
+]

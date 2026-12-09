@@ -1,0 +1,5 @@
+.DS_Store
+__pycache__/
+.venv/
+~$*.xlsx
+/research/申请材料草稿.md
